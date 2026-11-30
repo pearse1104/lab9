@@ -4,6 +4,7 @@ on:
   push:
     branches: 
       - main
+      - test
 
 jobs:
   lab9-basic-tests:
